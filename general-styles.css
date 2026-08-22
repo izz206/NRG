@@ -1,5 +1,9 @@
 body{
     height: 200vh;
+    background-image: url('sumner-mahaffey-7Y0NshQLohk-unsplash.jpg');
+    width: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
 }
 
 
